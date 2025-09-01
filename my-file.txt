@@ -1,0 +1,4 @@
+Nama        : Jeremy Panjaitan
+NIM         : 1881027
+Email 	    : jeremy.panjaitan@unai.edu
+Mata Kuliah : Pemrograman Berbasis Objek (SI)
